@@ -1,0 +1,51 @@
+.scroll-wrapper {
+  position: relative;
+  overflow: visible;
+  width: 100%;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    scroll-behavior: smooth;
+    gap: 10px;
+    position: relative;
+    overflow-x: auto;
+    overflow-y: visible;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-btn {
+    position: absolute;
+    border-radius: 10px;
+    height: 150px;
+    top: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 2;
+}
+
+.scroll-btn img {
+    width: 40px;
+    object-fit: contain;
+}
+
+.scroll-btn:hover {
+    background: #6d6d6e66;
+}
+
+.scroll-btn.left {
+    left: 0;
+}
+
+.scroll-btn.right {
+    right: 0;
+}
